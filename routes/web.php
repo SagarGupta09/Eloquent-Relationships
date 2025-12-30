@@ -7,3 +7,5 @@ Route::get('/', function () {
     return view('welcome');
 });
 Route::get('list',[SellerController::class,'list']);
+
+Route::get('many',[SellerController::class,'manyRel']);

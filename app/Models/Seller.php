@@ -11,4 +11,8 @@ class Seller extends Model
     function productData(){
         return $this ->hasOne(Product::class);
     }
+
+    function ProductManyData(){
+        return $this->hasMany(Product::class);
+    }
 }
