@@ -9,3 +9,4 @@ Route::get('/', function () {
 Route::get('list',[SellerController::class,'list']);
 
 Route::get('many',[SellerController::class,'manyRel']);
+Route::get('manyToOne',[SellerController::class,'manyToOne']);
